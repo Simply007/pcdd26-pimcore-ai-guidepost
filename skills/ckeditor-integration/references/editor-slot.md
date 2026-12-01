@@ -27,15 +27,20 @@ archaeology in the host's source.
 ## Selection when several editors are installed
 
 Hosts rarely arbitrate a slot: every editor plugin overrides it and the last
-registration wins. Make the choice explicit:
+registration wins. Follow the host's own rule instead of inventing one:
 
-- One config value decides (`editor: ckeditor | <other> | default`), read at
-  runtime.
-- Make your registration order deterministic. If the host orders plugins by
-  priority, record the built-in editor before anyone overrides it (lowest
-  priority) and apply the configured choice after everyone (highest priority).
-- When the configured editor is missing, fall back with a console warning.
-  Never leave the slot empty.
+- If the host's own editor plugins say "enable one at a time", ship yours the
+  same way: take the slot when the plugin is enabled, and document how to
+  switch (remove the other editor plugin, enable yours, round-trip real
+  content).
+- Selecting between installed editors at runtime from a plugin (probing the
+  built-in editor at the lowest priority, applying a config value at the
+  highest) is fragile: another plugin with an extreme priority races it, and
+  users get two ways to break the slot. The Pimcore bundle tried it and
+  dropped it in 0.3.0. If editors must coexist, ask the host for arbitration
+  (see `editor-contract.md`).
+- Never leave the slot empty: if your editor fails to load, the host's editor
+  should still render.
 
 ## Map every editing surface
 

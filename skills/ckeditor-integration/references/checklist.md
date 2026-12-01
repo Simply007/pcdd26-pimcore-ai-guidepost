@@ -5,7 +5,7 @@ before every line is checked or listed as a known limitation.
 
 ## Slot and lifecycle
 - [ ] Every rich text surface renders CKEditor (record fields, page regions, iframes, modals)
-- [ ] Editor selection config switches editors with no rebuild; a missing editor falls back with a warning
+- [ ] Only one editor plugin claims the slot (or the host arbitrates), and switching editors is documented and round-trip tested
 - [ ] Opening a record and closing it without edits leaves it unmodified
 - [ ] External value changes (host undo, reload, language switch) show up in the editor
 - [ ] Closing the record destroys editors and shared contexts

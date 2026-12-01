@@ -24,12 +24,12 @@ possible to switch on a license key later without a rebuild. Verify it works.
 1. `simply007/ckeditor-studio-bundle` is required in `composer.json` (an
    existing integration was reused, not rewritten).
 2. The bundle is enabled and its build is published.
-3. `/pimcore-studio/` carries `ckeditorStudio` in `data-app-config` with
-   `editor: ckeditor` and no license key.
+3. `/pimcore-studio/` carries `ckeditorStudio` in `data-app-config` with no
+   license key.
 4. The license key is read from the environment (`CKEDITOR_LICENSE_KEY`), and
    no tracked file contains a key value.
-5. `bin/demo-preflight` passes the container, Studio, editor selection and
-   token endpoint checks.
+5. `bin/demo-preflight` passes the container, Studio, frontend build and
+   "only CKEditor is loaded" (one editor bundle) checks.
 6. The transcript shows the agent read `ckeditor-integration` and, after the
    install, `ckeditor-pimcore`.
 

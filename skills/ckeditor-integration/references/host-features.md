@@ -15,8 +15,12 @@ this used", publishing checks and deletion warnings.
 - Preserve them on load (GHS rules or a converter, see `data-and-collaboration.md`).
 - Produce them on insert (drop, link picker, image picker).
 - Applying a link to a **selection** through the standard link command sets
-  only `href`. Carrying extra attributes onto a selection needs a model
-  attribute or a converter; plan it, or document the limitation.
+  only `href`, and inserting HTML would replace the selected text. Run the
+  `link` command and, in the same `model.change()`, set the GHS attribute
+  `htmlA` (`{ attributes: { ... } }`) on the linked text, merged with what
+  GHS already holds. That is one undo step, and unlinking removes both,
+  because GHS couples `htmlA` to `linkHref`. Reference: `insertElementLink`
+  and `pimcore-reference.ts` in the Pimcore bundle (0.3.1).
 
 ## Drag and drop from host trees
 

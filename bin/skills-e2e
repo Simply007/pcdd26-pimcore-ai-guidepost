@@ -63,10 +63,9 @@ m = re.search(r"data-app-config=\"([^\"]*)\"", sys.stdin.read())
 cfg = json.loads(html.unescape(m.group(1))).get("ckeditorStudio") if m else None
 if cfg is None:
     print("  \033[31mFAIL\033[0m  no ckeditorStudio in data-app-config"); sys.exit(1)
-editor = cfg.get("editor")
 has_key = bool(cfg.get("licenseKey"))
-ok = editor == "ckeditor" and not has_key
-print(("  \033[32mOK\033[0m    " if ok else "  \033[31mFAIL\033[0m  ") + f"editor {editor}, license key configured: {has_key}")
+ok = not has_key
+print(("  \033[32mOK\033[0m    " if ok else "  \033[31mFAIL\033[0m  ") + f"ckeditorStudio in app config, license key configured: {has_key}")
 sys.exit(0 if ok else 1)
 ' || fails=$((fails + 1))
   code=$(curl -s -o /dev/null -w '%{http_code}' -m 15 "$BASE/pimcore-studio/api/ckeditor-studio/cs-token")
@@ -78,7 +77,7 @@ sys.exit(0 if ok else 1)
 
   echo "Preflight"
   preflight=$(bin/demo-preflight 2>&1)
-  for line in "pimcore-studio/ (200)" "frontend build" "editor selection: ckeditor"; do
+  for line in "pimcore-studio/ (200)" "frontend build" "only CKEditor is loaded"; do
     if printf '%s' "$preflight" | grep -F "$line" | grep -q "OK"; then ok "preflight: $line"; else bad "preflight: $line"; fi
   done
 

@@ -72,7 +72,7 @@ Prerequisites: Docker with Docker Compose. You do not need PHP or Composer on yo
    | <http://localhost/landing> | A page of the "Landing page" document type, once you create one in Studio with the key `landing` |
    | <http://localhost/pimcore-studio/> | Pimcore Studio, the admin UI |
 
-6. Optional: run `bin/demo-preflight` from the repository root. It checks the containers, the demo pages, the published editor build, the editor selection and which CKEditor premium features are on (states only, never key values). It also checks two pages created by hand for the talk (`/landing` and `/blog/preparing-for-ai-coding-agents`), so on a fresh install expect those two to fail until you create them.
+6. Optional: run `bin/demo-preflight` from the repository root. It checks the containers, the demo pages, the published editor build, that only one editor bundle (CKEditor) is loaded, and which CKEditor premium features are on (states only, never key values). It also checks two pages created by hand for the talk (`/landing` and `/blog/preparing-for-ai-coding-agents`), so on a fresh install expect those two to fail until you create them.
 
 More Docker notes, the Codeception test commands and the Platform Version explanation are in [`docs/skeleton.md`](docs/skeleton.md).
 

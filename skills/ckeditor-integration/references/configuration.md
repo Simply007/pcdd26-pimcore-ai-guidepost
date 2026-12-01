@@ -6,7 +6,7 @@ There are usually three layers. Document their precedence (later wins):
 
 1. Integration defaults (toolbar preset, plugin set, GHS rules).
 2. Host-level config of the integration (the platform's config file or
-   settings screen): editor selection, toolbar, license key, premium gates.
+   settings screen): toolbar, license key, premium gates.
 3. Per-field config from the host (field definition, template options), which
    may be shaped for the previous editor. Pass through genuine CKEditor
    options; map or ignore the rest, and say which.

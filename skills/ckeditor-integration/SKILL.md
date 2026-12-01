@@ -21,7 +21,7 @@ allowed-tools:
   - Grep
 metadata:
   author: Ondřej Chrastina
-  version: 0.1.0
+  version: 0.2.0
   complements: ckeditor/skills
   source: Simply007/pcdd26-pimcore-ai-guidepost
 ---
@@ -113,9 +113,9 @@ a separate skill, `ckeditor-pimcore`, shipped inside the Composer package
 https://github.com/Simply007/pimcore-studio-ckeditor-bundle); the reference
 installation is https://github.com/Simply007/pcdd26-pimcore-ai-guidepost. If
 the skill is not installed, the bundle README and source are the same
-reference. It shows:
+reference.
 Skip it unless you work on Pimcore or need a reference implementation of
-the premium path. It shows a registry slot with priority-based selection, an app config provider for
+the premium path. It shows a registry slot taken the way the host's own editor bundles take it, an app config provider for
 runtime settings, `pimcore_id` / `pimcore_type` references, an iframe editing
 surface, per-element AI context. Read it when you need a reference
 implementation.

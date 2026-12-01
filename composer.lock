@@ -7262,16 +7262,16 @@
         },
         {
             "name": "simply007/ckeditor-studio-bundle",
-            "version": "v0.3.0",
+            "version": "v0.3.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/Simply007/pimcore-studio-ckeditor-bundle.git",
-                "reference": "1e58e14dff322d19be0f3fea42557101a92492b3"
+                "reference": "8e3fea174200a39ebbaab32b640c0a65152f3c28"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/Simply007/pimcore-studio-ckeditor-bundle/zipball/1e58e14dff322d19be0f3fea42557101a92492b3",
-                "reference": "1e58e14dff322d19be0f3fea42557101a92492b3",
+                "url": "https://api.github.com/repos/Simply007/pimcore-studio-ckeditor-bundle/zipball/8e3fea174200a39ebbaab32b640c0a65152f3c28",
+                "reference": "8e3fea174200a39ebbaab32b640c0a65152f3c28",
                 "shasum": ""
             },
             "require": {
@@ -7315,7 +7315,7 @@
                 "issues": "https://github.com/Simply007/pimcore-studio-ckeditor-bundle/issues",
                 "source": "https://github.com/Simply007/pimcore-studio-ckeditor-bundle"
             },
-            "time": "2026-11-19T16:24:33+00:00"
+            "time": "2026-12-01T18:49:04+00:00"
         },
         {
             "name": "spatie/image-optimizer",
@@ -17180,5 +17180,5 @@
         "php": "~8.4.0 || ~8.5.0"
     },
     "platform-dev": {},
-    "plugin-api-version": "2.9.0"
+    "plugin-api-version": "2.6.0"
 }
